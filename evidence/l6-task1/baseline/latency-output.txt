@@ -1,0 +1,965 @@
+uart connected to pseudotty: /dev/pts/1
+*** Booting Zephyr OS build v4.4.0 ***
+[00:00:00.000,000] [0m<inf> homework: === L6 Homework: Runtime Investigation ===[0m
+[00:00:00.000,000] [0m<inf> homework: Control work must start within 10 ms[0m
+[00:00:00.000,000] [0m<inf> homework: Inspect, measure, trace, explain, and correct the delay[0m
+[00:00:00.545,000] [0m<inf> homework: [CONTROL] processed seq=0 response=40 ms[0m
+[00:00:00.795,000] [0m<inf> homework: [CONTROL] processed seq=1 response=40 ms[0m
+[00:00:01.045,000] [1;33m<wrn> homework: Skipped 2 messages[0m
+[00:00:01.045,000] [1;33m<wrn> homework: [DEADLINE] seq=2 response=40 ms deadline=10 ms misses=3[0m
+[00:00:01.045,000] [0m<inf> homework: [CONTROL] processed seq=2 response=40 ms[0m
+[00:00:01.295,000] [0m<inf> homework: [CONTROL] processed seq=3 response=40 ms[0m
+[00:00:01.545,000] [0m<inf> homework: [CONTROL] processed seq=4 response=40 ms[0m
+[00:00:01.795,000] [0m<inf> homework: [CONTROL] processed seq=5 response=40 ms[0m
+[00:00:02.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:02.045,000] [1;33m<wrn> homework: [DEADLINE] seq=6 response=40 ms deadline=10 ms misses=7[0m
+[00:00:02.045,000] [0m<inf> homework: [CONTROL] processed seq=6 response=40 ms[0m
+[00:00:02.295,000] [0m<inf> homework: [CONTROL] processed seq=7 response=40 ms[0m
+[00:00:02.545,000] [0m<inf> homework: [CONTROL] processed seq=8 response=40 ms[0m
+[00:00:02.795,000] [0m<inf> homework: [CONTROL] processed seq=9 response=40 ms[0m
+[00:00:03.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:03.045,000] [1;33m<wrn> homework: [DEADLINE] seq=10 response=40 ms deadline=10 ms misses=11[0m
+[00:00:03.045,000] [0m<inf> homework: [CONTROL] processed seq=10 response=40 ms[0m
+[00:00:03.295,000] [0m<inf> homework: [CONTROL] processed seq=11 response=40 ms[0m
+[00:00:03.545,000] [0m<inf> homework: [CONTROL] processed seq=12 response=40 ms[0m
+[00:00:03.795,000] [0m<inf> homework: [CONTROL] processed seq=13 response=40 ms[0m
+[00:00:04.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:04.045,000] [1;33m<wrn> homework: [DEADLINE] seq=14 response=40 ms deadline=10 ms misses=15[0m
+[00:00:04.045,000] [0m<inf> homework: [CONTROL] processed seq=14 response=40 ms[0m
+[00:00:04.295,000] [0m<inf> homework: [CONTROL] processed seq=15 response=40 ms[0m
+[00:00:04.545,000] [0m<inf> homework: [CONTROL] processed seq=16 response=40 ms[0m
+[00:00:04.795,000] [0m<inf> homework: [CONTROL] processed seq=17 response=40 ms[0m
+[00:00:05.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:05.045,000] [1;33m<wrn> homework: [DEADLINE] seq=18 response=40 ms deadline=10 ms misses=19[0m
+[00:00:05.045,000] [0m<inf> homework: [CONTROL] processed seq=18 response=40 ms[0m
+[00:00:05.295,000] [0m<inf> homework: [CONTROL] processed seq=19 response=40 ms[0m
+[00:00:05.545,000] [0m<inf> homework: [CONTROL] processed seq=20 response=40 ms[0m
+[00:00:05.795,000] [0m<inf> homework: [CONTROL] processed seq=21 response=40 ms[0m
+[00:00:06.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:06.045,000] [1;33m<wrn> homework: [DEADLINE] seq=22 response=40 ms deadline=10 ms misses=23[0m
+[00:00:06.045,000] [0m<inf> homework: [CONTROL] processed seq=22 response=40 ms[0m
+[00:00:06.295,000] [0m<inf> homework: [CONTROL] processed seq=23 response=40 ms[0m
+[00:00:06.545,000] [0m<inf> homework: [CONTROL] processed seq=24 response=40 ms[0m
+[00:00:06.795,000] [0m<inf> homework: [CONTROL] processed seq=25 response=40 ms[0m
+[00:00:07.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:07.045,000] [1;33m<wrn> homework: [DEADLINE] seq=26 response=40 ms deadline=10 ms misses=27[0m
+[00:00:07.045,000] [0m<inf> homework: [CONTROL] processed seq=26 response=40 ms[0m
+[00:00:07.295,000] [0m<inf> homework: [CONTROL] processed seq=27 response=40 ms[0m
+[00:00:07.545,000] [0m<inf> homework: [CONTROL] processed seq=28 response=40 ms[0m
+[00:00:07.795,000] [0m<inf> homework: [CONTROL] processed seq=29 response=40 ms[0m
+[00:00:08.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:08.045,000] [1;33m<wrn> homework: [DEADLINE] seq=30 response=40 ms deadline=10 ms misses=31[0m
+[00:00:08.045,000] [0m<inf> homework: [CONTROL] processed seq=30 response=40 ms[0m
+[00:00:08.295,000] [0m<inf> homework: [CONTROL] processed seq=31 response=40 ms[0m
+[00:00:08.545,000] [0m<inf> homework: [CONTROL] processed seq=32 response=40 ms[0m
+[00:00:08.795,000] [0m<inf> homework: [CONTROL] processed seq=33 response=40 ms[0m
+[00:00:09.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:09.045,000] [1;33m<wrn> homework: [DEADLINE] seq=34 response=40 ms deadline=10 ms misses=35[0m
+[00:00:09.045,000] [0m<inf> homework: [CONTROL] processed seq=34 response=40 ms[0m
+[00:00:09.295,000] [0m<inf> homework: [CONTROL] processed seq=35 response=40 ms[0m
+[00:00:09.545,000] [0m<inf> homework: [CONTROL] processed seq=36 response=40 ms[0m
+[00:00:09.795,000] [0m<inf> homework: [CONTROL] processed seq=37 response=40 ms[0m
+[00:00:10.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:10.045,000] [1;33m<wrn> homework: [DEADLINE] seq=38 response=40 ms deadline=10 ms misses=39[0m
+[00:00:10.045,000] [0m<inf> homework: [CONTROL] processed seq=38 response=40 ms[0m
+[00:00:10.295,000] [0m<inf> homework: [CONTROL] processed seq=39 response=40 ms[0m
+[00:00:10.545,000] [0m<inf> homework: [CONTROL] processed seq=40 response=40 ms[0m
+[00:00:10.795,000] [0m<inf> homework: [CONTROL] processed seq=41 response=40 ms[0m
+[00:00:11.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:11.045,000] [1;33m<wrn> homework: [DEADLINE] seq=42 response=40 ms deadline=10 ms misses=43[0m
+[00:00:11.045,000] [0m<inf> homework: [CONTROL] processed seq=42 response=40 ms[0m
+[00:00:11.295,000] [0m<inf> homework: [CONTROL] processed seq=43 response=40 ms[0m
+[00:00:11.545,000] [0m<inf> homework: [CONTROL] processed seq=44 response=40 ms[0m
+[00:00:11.795,000] [0m<inf> homework: [CONTROL] processed seq=45 response=40 ms[0m
+[00:00:12.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:12.045,000] [1;33m<wrn> homework: [DEADLINE] seq=46 response=40 ms deadline=10 ms misses=47[0m
+[00:00:12.045,000] [0m<inf> homework: [CONTROL] processed seq=46 response=40 ms[0m
+[00:00:12.295,000] [0m<inf> homework: [CONTROL] processed seq=47 response=40 ms[0m
+[00:00:12.545,000] [0m<inf> homework: [CONTROL] processed seq=48 response=40 ms[0m
+[00:00:12.795,000] [0m<inf> homework: [CONTROL] processed seq=49 response=40 ms[0m
+[00:00:13.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:13.045,000] [1;33m<wrn> homework: [DEADLINE] seq=50 response=40 ms deadline=10 ms misses=51[0m
+[00:00:13.045,000] [0m<inf> homework: [CONTROL] processed seq=50 response=40 ms[0m
+[00:00:13.295,000] [0m<inf> homework: [CONTROL] processed seq=51 response=40 ms[0m
+[00:00:13.545,000] [0m<inf> homework: [CONTROL] processed seq=52 response=40 ms[0m
+[00:00:13.795,000] [0m<inf> homework: [CONTROL] processed seq=53 response=40 ms[0m
+[00:00:14.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:14.045,000] [1;33m<wrn> homework: [DEADLINE] seq=54 response=40 ms deadline=10 ms misses=55[0m
+[00:00:14.045,000] [0m<inf> homework: [CONTROL] processed seq=54 response=40 ms[0m
+[00:00:14.295,000] [0m<inf> homework: [CONTROL] processed seq=55 response=40 ms[0m
+[00:00:14.545,000] [0m<inf> homework: [CONTROL] processed seq=56 response=40 ms[0m
+[00:00:14.795,000] [0m<inf> homework: [CONTROL] processed seq=57 response=40 ms[0m
+[00:00:15.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:15.045,000] [1;33m<wrn> homework: [DEADLINE] seq=58 response=40 ms deadline=10 ms misses=59[0m
+[00:00:15.045,000] [0m<inf> homework: [CONTROL] processed seq=58 response=40 ms[0m
+[00:00:15.295,000] [0m<inf> homework: [CONTROL] processed seq=59 response=40 ms[0m
+[00:00:15.545,000] [0m<inf> homework: [CONTROL] processed seq=60 response=40 ms[0m
+[00:00:15.795,000] [0m<inf> homework: [CONTROL] processed seq=61 response=40 ms[0m
+[00:00:16.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:16.045,000] [1;33m<wrn> homework: [DEADLINE] seq=62 response=40 ms deadline=10 ms misses=63[0m
+[00:00:16.045,000] [0m<inf> homework: [CONTROL] processed seq=62 response=40 ms[0m
+[00:00:16.295,000] [0m<inf> homework: [CONTROL] processed seq=63 response=40 ms[0m
+[00:00:16.545,000] [0m<inf> homework: [CONTROL] processed seq=64 response=40 ms[0m
+[00:00:16.795,000] [0m<inf> homework: [CONTROL] processed seq=65 response=40 ms[0m
+[00:00:17.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:17.045,000] [1;33m<wrn> homework: [DEADLINE] seq=66 response=40 ms deadline=10 ms misses=67[0m
+[00:00:17.045,000] [0m<inf> homework: [CONTROL] processed seq=66 response=40 ms[0m
+[00:00:17.295,000] [0m<inf> homework: [CONTROL] processed seq=67 response=40 ms[0m
+[00:00:17.545,000] [0m<inf> homework: [CONTROL] processed seq=68 response=40 ms[0m
+[00:00:17.795,000] [0m<inf> homework: [CONTROL] processed seq=69 response=40 ms[0m
+[00:00:18.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:18.045,000] [1;33m<wrn> homework: [DEADLINE] seq=70 response=40 ms deadline=10 ms misses=71[0m
+[00:00:18.045,000] [0m<inf> homework: [CONTROL] processed seq=70 response=40 ms[0m
+[00:00:18.295,000] [0m<inf> homework: [CONTROL] processed seq=71 response=40 ms[0m
+[00:00:18.545,000] [0m<inf> homework: [CONTROL] processed seq=72 response=40 ms[0m
+[00:00:18.795,000] [0m<inf> homework: [CONTROL] processed seq=73 response=40 ms[0m
+[00:00:19.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:19.045,000] [1;33m<wrn> homework: [DEADLINE] seq=74 response=40 ms deadline=10 ms misses=75[0m
+[00:00:19.045,000] [0m<inf> homework: [CONTROL] processed seq=74 response=40 ms[0m
+[00:00:19.295,000] [0m<inf> homework: [CONTROL] processed seq=75 response=40 ms[0m
+[00:00:19.545,000] [0m<inf> homework: [CONTROL] processed seq=76 response=40 ms[0m
+[00:00:19.795,000] [0m<inf> homework: [CONTROL] processed seq=77 response=40 ms[0m
+[00:00:20.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:20.045,000] [1;33m<wrn> homework: [DEADLINE] seq=78 response=40 ms deadline=10 ms misses=79[0m
+[00:00:20.045,000] [0m<inf> homework: [CONTROL] processed seq=78 response=40 ms[0m
+[00:00:20.295,000] [0m<inf> homework: [CONTROL] processed seq=79 response=40 ms[0m
+[00:00:20.545,000] [0m<inf> homework: [CONTROL] processed seq=80 response=40 ms[0m
+[00:00:20.795,000] [0m<inf> homework: [CONTROL] processed seq=81 response=40 ms[0m
+[00:00:21.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:21.045,000] [1;33m<wrn> homework: [DEADLINE] seq=82 response=40 ms deadline=10 ms misses=83[0m
+[00:00:21.045,000] [0m<inf> homework: [CONTROL] processed seq=82 response=40 ms[0m
+[00:00:21.295,000] [0m<inf> homework: [CONTROL] processed seq=83 response=40 ms[0m
+[00:00:21.545,000] [0m<inf> homework: [CONTROL] processed seq=84 response=40 ms[0m
+[00:00:21.795,000] [0m<inf> homework: [CONTROL] processed seq=85 response=40 ms[0m
+[00:00:22.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:22.045,000] [1;33m<wrn> homework: [DEADLINE] seq=86 response=40 ms deadline=10 ms misses=87[0m
+[00:00:22.045,000] [0m<inf> homework: [CONTROL] processed seq=86 response=40 ms[0m
+[00:00:22.295,000] [0m<inf> homework: [CONTROL] processed seq=87 response=40 ms[0m
+[00:00:22.545,000] [0m<inf> homework: [CONTROL] processed seq=88 response=40 ms[0m
+[00:00:22.795,000] [0m<inf> homework: [CONTROL] processed seq=89 response=40 ms[0m
+[00:00:23.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:23.045,000] [1;33m<wrn> homework: [DEADLINE] seq=90 response=40 ms deadline=10 ms misses=91[0m
+[00:00:23.045,000] [0m<inf> homework: [CONTROL] processed seq=90 response=40 ms[0m
+[00:00:23.295,000] [0m<inf> homework: [CONTROL] processed seq=91 response=40 ms[0m
+[00:00:23.545,000] [0m<inf> homework: [CONTROL] processed seq=92 response=40 ms[0m
+[00:00:23.795,000] [0m<inf> homework: [CONTROL] processed seq=93 response=40 ms[0m
+[00:00:24.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:24.045,000] [1;33m<wrn> homework: [DEADLINE] seq=94 response=40 ms deadline=10 ms misses=95[0m
+[00:00:24.045,000] [0m<inf> homework: [CONTROL] processed seq=94 response=40 ms[0m
+[00:00:24.295,000] [0m<inf> homework: [CONTROL] processed seq=95 response=40 ms[0m
+[00:00:24.545,000] [0m<inf> homework: [CONTROL] processed seq=96 response=40 ms[0m
+[00:00:24.795,000] [0m<inf> homework: [CONTROL] processed seq=97 response=40 ms[0m
+[00:00:25.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:25.045,000] [1;33m<wrn> homework: [DEADLINE] seq=98 response=40 ms deadline=10 ms misses=99[0m
+[00:00:25.045,000] [0m<inf> homework: [CONTROL] processed seq=98 response=40 ms[0m
+[00:00:25.295,000] [0m<inf> homework: [CONTROL] processed seq=99 response=40 ms[0m
+[00:00:25.545,000] [0m<inf> homework: [CONTROL] processed seq=100 response=40 ms[0m
+[00:00:25.795,000] [0m<inf> homework: [CONTROL] processed seq=101 response=40 ms[0m
+[00:00:26.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:26.045,000] [1;33m<wrn> homework: [DEADLINE] seq=102 response=40 ms deadline=10 ms misses=103[0m
+[00:00:26.045,000] [0m<inf> homework: [CONTROL] processed seq=102 response=40 ms[0m
+[00:00:26.295,000] [0m<inf> homework: [CONTROL] processed seq=103 response=40 ms[0m
+[00:00:26.545,000] [0m<inf> homework: [CONTROL] processed seq=104 response=40 ms[0m
+[00:00:26.795,000] [0m<inf> homework: [CONTROL] processed seq=105 response=40 ms[0m
+[00:00:27.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:27.045,000] [1;33m<wrn> homework: [DEADLINE] seq=106 response=40 ms deadline=10 ms misses=107[0m
+[00:00:27.045,000] [0m<inf> homework: [CONTROL] processed seq=106 response=40 ms[0m
+[00:00:27.295,000] [0m<inf> homework: [CONTROL] processed seq=107 response=40 ms[0m
+[00:00:27.545,000] [0m<inf> homework: [CONTROL] processed seq=108 response=40 ms[0m
+[00:00:27.795,000] [0m<inf> homework: [CONTROL] processed seq=109 response=40 ms[0m
+[00:00:28.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:28.045,000] [1;33m<wrn> homework: [DEADLINE] seq=110 response=40 ms deadline=10 ms misses=111[0m
+[00:00:28.045,000] [0m<inf> homework: [CONTROL] processed seq=110 response=40 ms[0m
+[00:00:28.295,000] [0m<inf> homework: [CONTROL] processed seq=111 response=40 ms[0m
+[00:00:28.545,000] [0m<inf> homework: [CONTROL] processed seq=112 response=40 ms[0m
+[00:00:28.795,000] [0m<inf> homework: [CONTROL] processed seq=113 response=40 ms[0m
+[00:00:29.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:29.045,000] [1;33m<wrn> homework: [DEADLINE] seq=114 response=40 ms deadline=10 ms misses=115[0m
+[00:00:29.045,000] [0m<inf> homework: [CONTROL] processed seq=114 response=40 ms[0m
+[00:00:29.295,000] [0m<inf> homework: [CONTROL] processed seq=115 response=40 ms[0m
+[00:00:29.545,000] [0m<inf> homework: [CONTROL] processed seq=116 response=40 ms[0m
+[00:00:29.795,000] [0m<inf> homework: [CONTROL] processed seq=117 response=40 ms[0m
+[00:00:30.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:30.045,000] [1;33m<wrn> homework: [DEADLINE] seq=118 response=40 ms deadline=10 ms misses=119[0m
+[00:00:30.045,000] [0m<inf> homework: [CONTROL] processed seq=118 response=40 ms[0m
+[00:00:30.295,000] [0m<inf> homework: [CONTROL] processed seq=119 response=40 ms[0m
+[00:00:30.545,000] [0m<inf> homework: [CONTROL] processed seq=120 response=40 ms[0m
+[00:00:30.795,000] [0m<inf> homework: [CONTROL] processed seq=121 response=40 ms[0m
+[00:00:31.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:31.045,000] [1;33m<wrn> homework: [DEADLINE] seq=122 response=40 ms deadline=10 ms misses=123[0m
+[00:00:31.045,000] [0m<inf> homework: [CONTROL] processed seq=122 response=40 ms[0m
+[00:00:31.295,000] [0m<inf> homework: [CONTROL] processed seq=123 response=40 ms[0m
+[00:00:31.545,000] [0m<inf> homework: [CONTROL] processed seq=124 response=40 ms[0m
+[00:00:31.795,000] [0m<inf> homework: [CONTROL] processed seq=125 response=40 ms[0m
+[00:00:32.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:32.045,000] [1;33m<wrn> homework: [DEADLINE] seq=126 response=40 ms deadline=10 ms misses=127[0m
+[00:00:32.045,000] [0m<inf> homework: [CONTROL] processed seq=126 response=40 ms[0m
+[00:00:32.295,000] [0m<inf> homework: [CONTROL] processed seq=127 response=40 ms[0m
+[00:00:32.545,000] [0m<inf> homework: [CONTROL] processed seq=128 response=40 ms[0m
+[00:00:32.795,000] [0m<inf> homework: [CONTROL] processed seq=129 response=40 ms[0m
+[00:00:33.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:33.045,000] [1;33m<wrn> homework: [DEADLINE] seq=130 response=40 ms deadline=10 ms misses=131[0m
+[00:00:33.045,000] [0m<inf> homework: [CONTROL] processed seq=130 response=40 ms[0m
+[00:00:33.295,000] [0m<inf> homework: [CONTROL] processed seq=131 response=40 ms[0m
+[00:00:33.545,000] [0m<inf> homework: [CONTROL] processed seq=132 response=40 ms[0m
+[00:00:33.795,000] [0m<inf> homework: [CONTROL] processed seq=133 response=40 ms[0m
+[00:00:34.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:34.045,000] [1;33m<wrn> homework: [DEADLINE] seq=134 response=40 ms deadline=10 ms misses=135[0m
+[00:00:34.045,000] [0m<inf> homework: [CONTROL] processed seq=134 response=40 ms[0m
+[00:00:34.295,000] [0m<inf> homework: [CONTROL] processed seq=135 response=40 ms[0m
+[00:00:34.545,000] [0m<inf> homework: [CONTROL] processed seq=136 response=40 ms[0m
+[00:00:34.795,000] [0m<inf> homework: [CONTROL] processed seq=137 response=40 ms[0m
+[00:00:35.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:35.045,000] [1;33m<wrn> homework: [DEADLINE] seq=138 response=40 ms deadline=10 ms misses=139[0m
+[00:00:35.045,000] [0m<inf> homework: [CONTROL] processed seq=138 response=40 ms[0m
+[00:00:35.295,000] [0m<inf> homework: [CONTROL] processed seq=139 response=40 ms[0m
+[00:00:35.545,000] [0m<inf> homework: [CONTROL] processed seq=140 response=40 ms[0m
+[00:00:35.795,000] [0m<inf> homework: [CONTROL] processed seq=141 response=40 ms[0m
+[00:00:36.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:36.045,000] [1;33m<wrn> homework: [DEADLINE] seq=142 response=40 ms deadline=10 ms misses=143[0m
+[00:00:36.045,000] [0m<inf> homework: [CONTROL] processed seq=142 response=40 ms[0m
+[00:00:36.295,000] [0m<inf> homework: [CONTROL] processed seq=143 response=40 ms[0m
+[00:00:36.545,000] [0m<inf> homework: [CONTROL] processed seq=144 response=40 ms[0m
+[00:00:36.795,000] [0m<inf> homework: [CONTROL] processed seq=145 response=40 ms[0m
+[00:00:37.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:37.045,000] [1;33m<wrn> homework: [DEADLINE] seq=146 response=40 ms deadline=10 ms misses=147[0m
+[00:00:37.045,000] [0m<inf> homework: [CONTROL] processed seq=146 response=40 ms[0m
+[00:00:37.295,000] [0m<inf> homework: [CONTROL] processed seq=147 response=40 ms[0m
+[00:00:37.545,000] [0m<inf> homework: [CONTROL] processed seq=148 response=40 ms[0m
+[00:00:37.795,000] [0m<inf> homework: [CONTROL] processed seq=149 response=40 ms[0m
+[00:00:38.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:38.045,000] [1;33m<wrn> homework: [DEADLINE] seq=150 response=40 ms deadline=10 ms misses=151[0m
+[00:00:38.045,000] [0m<inf> homework: [CONTROL] processed seq=150 response=40 ms[0m
+[00:00:38.295,000] [0m<inf> homework: [CONTROL] processed seq=151 response=40 ms[0m
+[00:00:38.545,000] [0m<inf> homework: [CONTROL] processed seq=152 response=40 ms[0m
+[00:00:38.795,000] [0m<inf> homework: [CONTROL] processed seq=153 response=40 ms[0m
+[00:00:39.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:39.045,000] [1;33m<wrn> homework: [DEADLINE] seq=154 response=40 ms deadline=10 ms misses=155[0m
+[00:00:39.045,000] [0m<inf> homework: [CONTROL] processed seq=154 response=40 ms[0m
+[00:00:39.295,000] [0m<inf> homework: [CONTROL] processed seq=155 response=40 ms[0m
+[00:00:39.545,000] [0m<inf> homework: [CONTROL] processed seq=156 response=40 ms[0m
+[00:00:39.795,000] [0m<inf> homework: [CONTROL] processed seq=157 response=40 ms[0m
+[00:00:40.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:40.045,000] [1;33m<wrn> homework: [DEADLINE] seq=158 response=40 ms deadline=10 ms misses=159[0m
+[00:00:40.045,000] [0m<inf> homework: [CONTROL] processed seq=158 response=40 ms[0m
+[00:00:40.295,000] [0m<inf> homework: [CONTROL] processed seq=159 response=40 ms[0m
+[00:00:40.545,000] [0m<inf> homework: [CONTROL] processed seq=160 response=40 ms[0m
+[00:00:40.795,000] [0m<inf> homework: [CONTROL] processed seq=161 response=40 ms[0m
+[00:00:41.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:41.045,000] [1;33m<wrn> homework: [DEADLINE] seq=162 response=40 ms deadline=10 ms misses=163[0m
+[00:00:41.045,000] [0m<inf> homework: [CONTROL] processed seq=162 response=40 ms[0m
+[00:00:41.295,000] [0m<inf> homework: [CONTROL] processed seq=163 response=40 ms[0m
+[00:00:41.545,000] [0m<inf> homework: [CONTROL] processed seq=164 response=40 ms[0m
+[00:00:41.795,000] [0m<inf> homework: [CONTROL] processed seq=165 response=40 ms[0m
+[00:00:42.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:42.045,000] [1;33m<wrn> homework: [DEADLINE] seq=166 response=40 ms deadline=10 ms misses=167[0m
+[00:00:42.045,000] [0m<inf> homework: [CONTROL] processed seq=166 response=40 ms[0m
+[00:00:42.295,000] [0m<inf> homework: [CONTROL] processed seq=167 response=40 ms[0m
+[00:00:42.545,000] [0m<inf> homework: [CONTROL] processed seq=168 response=40 ms[0m
+[00:00:42.795,000] [0m<inf> homework: [CONTROL] processed seq=169 response=40 ms[0m
+[00:00:43.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:43.045,000] [1;33m<wrn> homework: [DEADLINE] seq=170 response=40 ms deadline=10 ms misses=171[0m
+[00:00:43.045,000] [0m<inf> homework: [CONTROL] processed seq=170 response=40 ms[0m
+[00:00:43.295,000] [0m<inf> homework: [CONTROL] processed seq=171 response=40 ms[0m
+[00:00:43.545,000] [0m<inf> homework: [CONTROL] processed seq=172 response=40 ms[0m
+[00:00:43.795,000] [0m<inf> homework: [CONTROL] processed seq=173 response=40 ms[0m
+[00:00:44.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:44.045,000] [1;33m<wrn> homework: [DEADLINE] seq=174 response=40 ms deadline=10 ms misses=175[0m
+[00:00:44.045,000] [0m<inf> homework: [CONTROL] processed seq=174 response=40 ms[0m
+[00:00:44.295,000] [0m<inf> homework: [CONTROL] processed seq=175 response=40 ms[0m
+[00:00:44.545,000] [0m<inf> homework: [CONTROL] processed seq=176 response=40 ms[0m
+[00:00:44.795,000] [0m<inf> homework: [CONTROL] processed seq=177 response=40 ms[0m
+[00:00:45.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:45.045,000] [1;33m<wrn> homework: [DEADLINE] seq=178 response=40 ms deadline=10 ms misses=179[0m
+[00:00:45.045,000] [0m<inf> homework: [CONTROL] processed seq=178 response=40 ms[0m
+[00:00:45.295,000] [0m<inf> homework: [CONTROL] processed seq=179 response=40 ms[0m
+[00:00:45.545,000] [0m<inf> homework: [CONTROL] processed seq=180 response=40 ms[0m
+[00:00:45.795,000] [0m<inf> homework: [CONTROL] processed seq=181 response=40 ms[0m
+[00:00:46.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:46.045,000] [1;33m<wrn> homework: [DEADLINE] seq=182 response=40 ms deadline=10 ms misses=183[0m
+[00:00:46.045,000] [0m<inf> homework: [CONTROL] processed seq=182 response=40 ms[0m
+[00:00:46.295,000] [0m<inf> homework: [CONTROL] processed seq=183 response=40 ms[0m
+[00:00:46.545,000] [0m<inf> homework: [CONTROL] processed seq=184 response=40 ms[0m
+[00:00:46.795,000] [0m<inf> homework: [CONTROL] processed seq=185 response=40 ms[0m
+[00:00:47.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:47.045,000] [1;33m<wrn> homework: [DEADLINE] seq=186 response=40 ms deadline=10 ms misses=187[0m
+[00:00:47.045,000] [0m<inf> homework: [CONTROL] processed seq=186 response=40 ms[0m
+[00:00:47.295,000] [0m<inf> homework: [CONTROL] processed seq=187 response=40 ms[0m
+[00:00:47.545,000] [0m<inf> homework: [CONTROL] processed seq=188 response=40 ms[0m
+[00:00:47.795,000] [0m<inf> homework: [CONTROL] processed seq=189 response=40 ms[0m
+[00:00:48.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:48.045,000] [1;33m<wrn> homework: [DEADLINE] seq=190 response=40 ms deadline=10 ms misses=191[0m
+[00:00:48.045,000] [0m<inf> homework: [CONTROL] processed seq=190 response=40 ms[0m
+[00:00:48.295,000] [0m<inf> homework: [CONTROL] processed seq=191 response=40 ms[0m
+[00:00:48.545,000] [0m<inf> homework: [CONTROL] processed seq=192 response=40 ms[0m
+[00:00:48.795,000] [0m<inf> homework: [CONTROL] processed seq=193 response=40 ms[0m
+[00:00:49.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:49.045,000] [1;33m<wrn> homework: [DEADLINE] seq=194 response=40 ms deadline=10 ms misses=195[0m
+[00:00:49.045,000] [0m<inf> homework: [CONTROL] processed seq=194 response=40 ms[0m
+[00:00:49.295,000] [0m<inf> homework: [CONTROL] processed seq=195 response=40 ms[0m
+[00:00:49.545,000] [0m<inf> homework: [CONTROL] processed seq=196 response=40 ms[0m
+[00:00:49.795,000] [0m<inf> homework: [CONTROL] processed seq=197 response=40 ms[0m
+[00:00:50.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:50.045,000] [1;33m<wrn> homework: [DEADLINE] seq=198 response=40 ms deadline=10 ms misses=199[0m
+[00:00:50.045,000] [0m<inf> homework: [CONTROL] processed seq=198 response=40 ms[0m
+[00:00:50.295,000] [0m<inf> homework: [CONTROL] processed seq=199 response=40 ms[0m
+[00:00:50.545,000] [0m<inf> homework: [CONTROL] processed seq=200 response=40 ms[0m
+[00:00:50.795,000] [0m<inf> homework: [CONTROL] processed seq=201 response=40 ms[0m
+[00:00:51.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:51.045,000] [1;33m<wrn> homework: [DEADLINE] seq=202 response=40 ms deadline=10 ms misses=203[0m
+[00:00:51.045,000] [0m<inf> homework: [CONTROL] processed seq=202 response=40 ms[0m
+[00:00:51.295,000] [0m<inf> homework: [CONTROL] processed seq=203 response=40 ms[0m
+[00:00:51.545,000] [0m<inf> homework: [CONTROL] processed seq=204 response=40 ms[0m
+[00:00:51.795,000] [0m<inf> homework: [CONTROL] processed seq=205 response=40 ms[0m
+[00:00:52.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:52.045,000] [1;33m<wrn> homework: [DEADLINE] seq=206 response=40 ms deadline=10 ms misses=207[0m
+[00:00:52.045,000] [0m<inf> homework: [CONTROL] processed seq=206 response=40 ms[0m
+[00:00:52.295,000] [0m<inf> homework: [CONTROL] processed seq=207 response=40 ms[0m
+[00:00:52.545,000] [0m<inf> homework: [CONTROL] processed seq=208 response=40 ms[0m
+[00:00:52.795,000] [0m<inf> homework: [CONTROL] processed seq=209 response=40 ms[0m
+[00:00:53.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:53.045,000] [1;33m<wrn> homework: [DEADLINE] seq=210 response=40 ms deadline=10 ms misses=211[0m
+[00:00:53.045,000] [0m<inf> homework: [CONTROL] processed seq=210 response=40 ms[0m
+[00:00:53.295,000] [0m<inf> homework: [CONTROL] processed seq=211 response=40 ms[0m
+[00:00:53.545,000] [0m<inf> homework: [CONTROL] processed seq=212 response=40 ms[0m
+[00:00:53.795,000] [0m<inf> homework: [CONTROL] processed seq=213 response=40 ms[0m
+[00:00:54.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:54.045,000] [1;33m<wrn> homework: [DEADLINE] seq=214 response=40 ms deadline=10 ms misses=215[0m
+[00:00:54.045,000] [0m<inf> homework: [CONTROL] processed seq=214 response=40 ms[0m
+[00:00:54.295,000] [0m<inf> homework: [CONTROL] processed seq=215 response=40 ms[0m
+[00:00:54.545,000] [0m<inf> homework: [CONTROL] processed seq=216 response=40 ms[0m
+[00:00:54.795,000] [0m<inf> homework: [CONTROL] processed seq=217 response=40 ms[0m
+[00:00:55.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:55.045,000] [1;33m<wrn> homework: [DEADLINE] seq=218 response=40 ms deadline=10 ms misses=219[0m
+[00:00:55.045,000] [0m<inf> homework: [CONTROL] processed seq=218 response=40 ms[0m
+[00:00:55.295,000] [0m<inf> homework: [CONTROL] processed seq=219 response=40 ms[0m
+[00:00:55.545,000] [0m<inf> homework: [CONTROL] processed seq=220 response=40 ms[0m
+[00:00:55.795,000] [0m<inf> homework: [CONTROL] processed seq=221 response=40 ms[0m
+[00:00:56.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:56.045,000] [1;33m<wrn> homework: [DEADLINE] seq=222 response=40 ms deadline=10 ms misses=223[0m
+[00:00:56.045,000] [0m<inf> homework: [CONTROL] processed seq=222 response=40 ms[0m
+[00:00:56.295,000] [0m<inf> homework: [CONTROL] processed seq=223 response=40 ms[0m
+[00:00:56.545,000] [0m<inf> homework: [CONTROL] processed seq=224 response=40 ms[0m
+[00:00:56.795,000] [0m<inf> homework: [CONTROL] processed seq=225 response=40 ms[0m
+[00:00:57.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:57.045,000] [1;33m<wrn> homework: [DEADLINE] seq=226 response=40 ms deadline=10 ms misses=227[0m
+[00:00:57.045,000] [0m<inf> homework: [CONTROL] processed seq=226 response=40 ms[0m
+[00:00:57.295,000] [0m<inf> homework: [CONTROL] processed seq=227 response=40 ms[0m
+[00:00:57.545,000] [0m<inf> homework: [CONTROL] processed seq=228 response=40 ms[0m
+[00:00:57.795,000] [0m<inf> homework: [CONTROL] processed seq=229 response=40 ms[0m
+[00:00:58.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:58.045,000] [1;33m<wrn> homework: [DEADLINE] seq=230 response=40 ms deadline=10 ms misses=231[0m
+[00:00:58.045,000] [0m<inf> homework: [CONTROL] processed seq=230 response=40 ms[0m
+[00:00:58.295,000] [0m<inf> homework: [CONTROL] processed seq=231 response=40 ms[0m
+[00:00:58.545,000] [0m<inf> homework: [CONTROL] processed seq=232 response=40 ms[0m
+[00:00:58.795,000] [0m<inf> homework: [CONTROL] processed seq=233 response=40 ms[0m
+[00:00:59.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:00:59.045,000] [1;33m<wrn> homework: [DEADLINE] seq=234 response=40 ms deadline=10 ms misses=235[0m
+[00:00:59.045,000] [0m<inf> homework: [CONTROL] processed seq=234 response=40 ms[0m
+[00:00:59.295,000] [0m<inf> homework: [CONTROL] processed seq=235 response=40 ms[0m
+[00:00:59.545,000] [0m<inf> homework: [CONTROL] processed seq=236 response=40 ms[0m
+[00:00:59.795,000] [0m<inf> homework: [CONTROL] processed seq=237 response=40 ms[0m
+[00:01:00.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:00.045,000] [1;33m<wrn> homework: [DEADLINE] seq=238 response=40 ms deadline=10 ms misses=239[0m
+[00:01:00.045,000] [0m<inf> homework: [CONTROL] processed seq=238 response=40 ms[0m
+[00:01:00.295,000] [0m<inf> homework: [CONTROL] processed seq=239 response=40 ms[0m
+[00:01:00.545,000] [0m<inf> homework: [CONTROL] processed seq=240 response=40 ms[0m
+[00:01:00.795,000] [0m<inf> homework: [CONTROL] processed seq=241 response=40 ms[0m
+[00:01:01.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:01.045,000] [1;33m<wrn> homework: [DEADLINE] seq=242 response=40 ms deadline=10 ms misses=243[0m
+[00:01:01.045,000] [0m<inf> homework: [CONTROL] processed seq=242 response=40 ms[0m
+[00:01:01.295,000] [0m<inf> homework: [CONTROL] processed seq=243 response=40 ms[0m
+[00:01:01.545,000] [0m<inf> homework: [CONTROL] processed seq=244 response=40 ms[0m
+[00:01:01.795,000] [0m<inf> homework: [CONTROL] processed seq=245 response=40 ms[0m
+[00:01:02.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:02.045,000] [1;33m<wrn> homework: [DEADLINE] seq=246 response=40 ms deadline=10 ms misses=247[0m
+[00:01:02.045,000] [0m<inf> homework: [CONTROL] processed seq=246 response=40 ms[0m
+[00:01:02.295,000] [0m<inf> homework: [CONTROL] processed seq=247 response=40 ms[0m
+[00:01:02.545,000] [0m<inf> homework: [CONTROL] processed seq=248 response=40 ms[0m
+[00:01:02.795,000] [0m<inf> homework: [CONTROL] processed seq=249 response=40 ms[0m
+[00:01:03.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:03.045,000] [1;33m<wrn> homework: [DEADLINE] seq=250 response=40 ms deadline=10 ms misses=251[0m
+[00:01:03.045,000] [0m<inf> homework: [CONTROL] processed seq=250 response=40 ms[0m
+[00:01:03.295,000] [0m<inf> homework: [CONTROL] processed seq=251 response=40 ms[0m
+[00:01:03.545,000] [0m<inf> homework: [CONTROL] processed seq=252 response=40 ms[0m
+[00:01:03.795,000] [0m<inf> homework: [CONTROL] processed seq=253 response=40 ms[0m
+[00:01:04.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:04.045,000] [1;33m<wrn> homework: [DEADLINE] seq=254 response=40 ms deadline=10 ms misses=255[0m
+[00:01:04.045,000] [0m<inf> homework: [CONTROL] processed seq=254 response=40 ms[0m
+[00:01:04.295,000] [0m<inf> homework: [CONTROL] processed seq=255 response=40 ms[0m
+[00:01:04.545,000] [0m<inf> homework: [CONTROL] processed seq=256 response=40 ms[0m
+[00:01:04.795,000] [0m<inf> homework: [CONTROL] processed seq=257 response=40 ms[0m
+[00:01:05.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:05.045,000] [1;33m<wrn> homework: [DEADLINE] seq=258 response=40 ms deadline=10 ms misses=259[0m
+[00:01:05.045,000] [0m<inf> homework: [CONTROL] processed seq=258 response=40 ms[0m
+[00:01:05.295,000] [0m<inf> homework: [CONTROL] processed seq=259 response=40 ms[0m
+[00:01:05.545,000] [0m<inf> homework: [CONTROL] processed seq=260 response=40 ms[0m
+[00:01:05.795,000] [0m<inf> homework: [CONTROL] processed seq=261 response=40 ms[0m
+[00:01:06.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:06.045,000] [1;33m<wrn> homework: [DEADLINE] seq=262 response=40 ms deadline=10 ms misses=263[0m
+[00:01:06.045,000] [0m<inf> homework: [CONTROL] processed seq=262 response=40 ms[0m
+[00:01:06.295,000] [0m<inf> homework: [CONTROL] processed seq=263 response=40 ms[0m
+[00:01:06.545,000] [0m<inf> homework: [CONTROL] processed seq=264 response=40 ms[0m
+[00:01:06.795,000] [0m<inf> homework: [CONTROL] processed seq=265 response=40 ms[0m
+[00:01:07.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:07.045,000] [1;33m<wrn> homework: [DEADLINE] seq=266 response=40 ms deadline=10 ms misses=267[0m
+[00:01:07.045,000] [0m<inf> homework: [CONTROL] processed seq=266 response=40 ms[0m
+[00:01:07.295,000] [0m<inf> homework: [CONTROL] processed seq=267 response=40 ms[0m
+[00:01:07.545,000] [0m<inf> homework: [CONTROL] processed seq=268 response=40 ms[0m
+[00:01:07.795,000] [0m<inf> homework: [CONTROL] processed seq=269 response=40 ms[0m
+[00:01:08.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:08.045,000] [1;33m<wrn> homework: [DEADLINE] seq=270 response=40 ms deadline=10 ms misses=271[0m
+[00:01:08.045,000] [0m<inf> homework: [CONTROL] processed seq=270 response=40 ms[0m
+[00:01:08.295,000] [0m<inf> homework: [CONTROL] processed seq=271 response=40 ms[0m
+[00:01:08.545,000] [0m<inf> homework: [CONTROL] processed seq=272 response=40 ms[0m
+[00:01:08.795,000] [0m<inf> homework: [CONTROL] processed seq=273 response=40 ms[0m
+[00:01:09.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:09.045,000] [1;33m<wrn> homework: [DEADLINE] seq=274 response=40 ms deadline=10 ms misses=275[0m
+[00:01:09.045,000] [0m<inf> homework: [CONTROL] processed seq=274 response=40 ms[0m
+[00:01:09.295,000] [0m<inf> homework: [CONTROL] processed seq=275 response=40 ms[0m
+[00:01:09.545,000] [0m<inf> homework: [CONTROL] processed seq=276 response=40 ms[0m
+[00:01:09.795,000] [0m<inf> homework: [CONTROL] processed seq=277 response=40 ms[0m
+[00:01:10.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:10.045,000] [1;33m<wrn> homework: [DEADLINE] seq=278 response=40 ms deadline=10 ms misses=279[0m
+[00:01:10.045,000] [0m<inf> homework: [CONTROL] processed seq=278 response=40 ms[0m
+[00:01:10.295,000] [0m<inf> homework: [CONTROL] processed seq=279 response=40 ms[0m
+[00:01:10.545,000] [0m<inf> homework: [CONTROL] processed seq=280 response=40 ms[0m
+[00:01:10.795,000] [0m<inf> homework: [CONTROL] processed seq=281 response=40 ms[0m
+[00:01:11.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:11.045,000] [1;33m<wrn> homework: [DEADLINE] seq=282 response=40 ms deadline=10 ms misses=283[0m
+[00:01:11.045,000] [0m<inf> homework: [CONTROL] processed seq=282 response=40 ms[0m
+[00:01:11.295,000] [0m<inf> homework: [CONTROL] processed seq=283 response=40 ms[0m
+[00:01:11.545,000] [0m<inf> homework: [CONTROL] processed seq=284 response=40 ms[0m
+[00:01:11.795,000] [0m<inf> homework: [CONTROL] processed seq=285 response=40 ms[0m
+[00:01:12.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:12.045,000] [1;33m<wrn> homework: [DEADLINE] seq=286 response=40 ms deadline=10 ms misses=287[0m
+[00:01:12.045,000] [0m<inf> homework: [CONTROL] processed seq=286 response=40 ms[0m
+[00:01:12.295,000] [0m<inf> homework: [CONTROL] processed seq=287 response=40 ms[0m
+[00:01:12.545,000] [0m<inf> homework: [CONTROL] processed seq=288 response=40 ms[0m
+[00:01:12.795,000] [0m<inf> homework: [CONTROL] processed seq=289 response=40 ms[0m
+[00:01:13.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:13.045,000] [1;33m<wrn> homework: [DEADLINE] seq=290 response=40 ms deadline=10 ms misses=291[0m
+[00:01:13.045,000] [0m<inf> homework: [CONTROL] processed seq=290 response=40 ms[0m
+[00:01:13.295,000] [0m<inf> homework: [CONTROL] processed seq=291 response=40 ms[0m
+[00:01:13.545,000] [0m<inf> homework: [CONTROL] processed seq=292 response=40 ms[0m
+[00:01:13.795,000] [0m<inf> homework: [CONTROL] processed seq=293 response=40 ms[0m
+[00:01:14.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:14.045,000] [1;33m<wrn> homework: [DEADLINE] seq=294 response=40 ms deadline=10 ms misses=295[0m
+[00:01:14.045,000] [0m<inf> homework: [CONTROL] processed seq=294 response=40 ms[0m
+[00:01:14.295,000] [0m<inf> homework: [CONTROL] processed seq=295 response=40 ms[0m
+[00:01:14.545,000] [0m<inf> homework: [CONTROL] processed seq=296 response=40 ms[0m
+[00:01:14.795,000] [0m<inf> homework: [CONTROL] processed seq=297 response=40 ms[0m
+[00:01:15.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:15.045,000] [1;33m<wrn> homework: [DEADLINE] seq=298 response=40 ms deadline=10 ms misses=299[0m
+[00:01:15.045,000] [0m<inf> homework: [CONTROL] processed seq=298 response=40 ms[0m
+[00:01:15.295,000] [0m<inf> homework: [CONTROL] processed seq=299 response=40 ms[0m
+[00:01:15.545,000] [0m<inf> homework: [CONTROL] processed seq=300 response=40 ms[0m
+[00:01:15.795,000] [0m<inf> homework: [CONTROL] processed seq=301 response=40 ms[0m
+[00:01:16.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:16.045,000] [1;33m<wrn> homework: [DEADLINE] seq=302 response=40 ms deadline=10 ms misses=303[0m
+[00:01:16.045,000] [0m<inf> homework: [CONTROL] processed seq=302 response=40 ms[0m
+[00:01:16.295,000] [0m<inf> homework: [CONTROL] processed seq=303 response=40 ms[0m
+[00:01:16.545,000] [0m<inf> homework: [CONTROL] processed seq=304 response=40 ms[0m
+[00:01:16.795,000] [0m<inf> homework: [CONTROL] processed seq=305 response=40 ms[0m
+[00:01:17.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:17.045,000] [1;33m<wrn> homework: [DEADLINE] seq=306 response=40 ms deadline=10 ms misses=307[0m
+[00:01:17.045,000] [0m<inf> homework: [CONTROL] processed seq=306 response=40 ms[0m
+[00:01:17.295,000] [0m<inf> homework: [CONTROL] processed seq=307 response=40 ms[0m
+[00:01:17.545,000] [0m<inf> homework: [CONTROL] processed seq=308 response=40 ms[0m
+[00:01:17.795,000] [0m<inf> homework: [CONTROL] processed seq=309 response=40 ms[0m
+[00:01:18.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:18.045,000] [1;33m<wrn> homework: [DEADLINE] seq=310 response=40 ms deadline=10 ms misses=311[0m
+[00:01:18.045,000] [0m<inf> homework: [CONTROL] processed seq=310 response=40 ms[0m
+[00:01:18.295,000] [0m<inf> homework: [CONTROL] processed seq=311 response=40 ms[0m
+[00:01:18.545,000] [0m<inf> homework: [CONTROL] processed seq=312 response=40 ms[0m
+[00:01:18.795,000] [0m<inf> homework: [CONTROL] processed seq=313 response=40 ms[0m
+[00:01:19.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:19.045,000] [1;33m<wrn> homework: [DEADLINE] seq=314 response=40 ms deadline=10 ms misses=315[0m
+[00:01:19.045,000] [0m<inf> homework: [CONTROL] processed seq=314 response=40 ms[0m
+[00:01:19.295,000] [0m<inf> homework: [CONTROL] processed seq=315 response=40 ms[0m
+[00:01:19.545,000] [0m<inf> homework: [CONTROL] processed seq=316 response=40 ms[0m
+[00:01:19.795,000] [0m<inf> homework: [CONTROL] processed seq=317 response=40 ms[0m
+[00:01:20.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:20.045,000] [1;33m<wrn> homework: [DEADLINE] seq=318 response=40 ms deadline=10 ms misses=319[0m
+[00:01:20.045,000] [0m<inf> homework: [CONTROL] processed seq=318 response=40 ms[0m
+[00:01:20.295,000] [0m<inf> homework: [CONTROL] processed seq=319 response=40 ms[0m
+[00:01:20.545,000] [0m<inf> homework: [CONTROL] processed seq=320 response=40 ms[0m
+[00:01:20.795,000] [0m<inf> homework: [CONTROL] processed seq=321 response=40 ms[0m
+[00:01:21.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:21.045,000] [1;33m<wrn> homework: [DEADLINE] seq=322 response=40 ms deadline=10 ms misses=323[0m
+[00:01:21.045,000] [0m<inf> homework: [CONTROL] processed seq=322 response=40 ms[0m
+[00:01:21.295,000] [0m<inf> homework: [CONTROL] processed seq=323 response=40 ms[0m
+[00:01:21.545,000] [0m<inf> homework: [CONTROL] processed seq=324 response=40 ms[0m
+[00:01:21.795,000] [0m<inf> homework: [CONTROL] processed seq=325 response=40 ms[0m
+[00:01:22.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:22.045,000] [1;33m<wrn> homework: [DEADLINE] seq=326 response=40 ms deadline=10 ms misses=327[0m
+[00:01:22.045,000] [0m<inf> homework: [CONTROL] processed seq=326 response=40 ms[0m
+[00:01:22.295,000] [0m<inf> homework: [CONTROL] processed seq=327 response=40 ms[0m
+[00:01:22.545,000] [0m<inf> homework: [CONTROL] processed seq=328 response=40 ms[0m
+[00:01:22.795,000] [0m<inf> homework: [CONTROL] processed seq=329 response=40 ms[0m
+[00:01:23.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:23.045,000] [1;33m<wrn> homework: [DEADLINE] seq=330 response=40 ms deadline=10 ms misses=331[0m
+[00:01:23.045,000] [0m<inf> homework: [CONTROL] processed seq=330 response=40 ms[0m
+[00:01:23.295,000] [0m<inf> homework: [CONTROL] processed seq=331 response=40 ms[0m
+[00:01:23.545,000] [0m<inf> homework: [CONTROL] processed seq=332 response=40 ms[0m
+[00:01:23.795,000] [0m<inf> homework: [CONTROL] processed seq=333 response=40 ms[0m
+[00:01:24.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:24.045,000] [1;33m<wrn> homework: [DEADLINE] seq=334 response=40 ms deadline=10 ms misses=335[0m
+[00:01:24.045,000] [0m<inf> homework: [CONTROL] processed seq=334 response=40 ms[0m
+[00:01:24.295,000] [0m<inf> homework: [CONTROL] processed seq=335 response=40 ms[0m
+[00:01:24.545,000] [0m<inf> homework: [CONTROL] processed seq=336 response=40 ms[0m
+[00:01:24.795,000] [0m<inf> homework: [CONTROL] processed seq=337 response=40 ms[0m
+[00:01:25.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:25.045,000] [1;33m<wrn> homework: [DEADLINE] seq=338 response=40 ms deadline=10 ms misses=339[0m
+[00:01:25.045,000] [0m<inf> homework: [CONTROL] processed seq=338 response=40 ms[0m
+[00:01:25.295,000] [0m<inf> homework: [CONTROL] processed seq=339 response=40 ms[0m
+[00:01:25.545,000] [0m<inf> homework: [CONTROL] processed seq=340 response=40 ms[0m
+[00:01:25.795,000] [0m<inf> homework: [CONTROL] processed seq=341 response=40 ms[0m
+[00:01:26.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:26.045,000] [1;33m<wrn> homework: [DEADLINE] seq=342 response=40 ms deadline=10 ms misses=343[0m
+[00:01:26.045,000] [0m<inf> homework: [CONTROL] processed seq=342 response=40 ms[0m
+[00:01:26.295,000] [0m<inf> homework: [CONTROL] processed seq=343 response=40 ms[0m
+[00:01:26.545,000] [0m<inf> homework: [CONTROL] processed seq=344 response=40 ms[0m
+[00:01:26.795,000] [0m<inf> homework: [CONTROL] processed seq=345 response=40 ms[0m
+[00:01:27.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:27.045,000] [1;33m<wrn> homework: [DEADLINE] seq=346 response=40 ms deadline=10 ms misses=347[0m
+[00:01:27.045,000] [0m<inf> homework: [CONTROL] processed seq=346 response=40 ms[0m
+[00:01:27.295,000] [0m<inf> homework: [CONTROL] processed seq=347 response=40 ms[0m
+[00:01:27.545,000] [0m<inf> homework: [CONTROL] processed seq=348 response=40 ms[0m
+[00:01:27.795,000] [0m<inf> homework: [CONTROL] processed seq=349 response=40 ms[0m
+[00:01:28.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:28.045,000] [1;33m<wrn> homework: [DEADLINE] seq=350 response=40 ms deadline=10 ms misses=351[0m
+[00:01:28.045,000] [0m<inf> homework: [CONTROL] processed seq=350 response=40 ms[0m
+[00:01:28.295,000] [0m<inf> homework: [CONTROL] processed seq=351 response=40 ms[0m
+[00:01:28.545,000] [0m<inf> homework: [CONTROL] processed seq=352 response=40 ms[0m
+[00:01:28.795,000] [0m<inf> homework: [CONTROL] processed seq=353 response=40 ms[0m
+[00:01:29.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:29.045,000] [1;33m<wrn> homework: [DEADLINE] seq=354 response=40 ms deadline=10 ms misses=355[0m
+[00:01:29.045,000] [0m<inf> homework: [CONTROL] processed seq=354 response=40 ms[0m
+[00:01:29.295,000] [0m<inf> homework: [CONTROL] processed seq=355 response=40 ms[0m
+[00:01:29.545,000] [0m<inf> homework: [CONTROL] processed seq=356 response=40 ms[0m
+[00:01:29.795,000] [0m<inf> homework: [CONTROL] processed seq=357 response=40 ms[0m
+[00:01:30.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:30.045,000] [1;33m<wrn> homework: [DEADLINE] seq=358 response=40 ms deadline=10 ms misses=359[0m
+[00:01:30.045,000] [0m<inf> homework: [CONTROL] processed seq=358 response=40 ms[0m
+[00:01:30.295,000] [0m<inf> homework: [CONTROL] processed seq=359 response=40 ms[0m
+[00:01:30.545,000] [0m<inf> homework: [CONTROL] processed seq=360 response=40 ms[0m
+[00:01:30.795,000] [0m<inf> homework: [CONTROL] processed seq=361 response=40 ms[0m
+[00:01:31.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:31.045,000] [1;33m<wrn> homework: [DEADLINE] seq=362 response=40 ms deadline=10 ms misses=363[0m
+[00:01:31.045,000] [0m<inf> homework: [CONTROL] processed seq=362 response=40 ms[0m
+[00:01:31.295,000] [0m<inf> homework: [CONTROL] processed seq=363 response=40 ms[0m
+[00:01:31.545,000] [0m<inf> homework: [CONTROL] processed seq=364 response=40 ms[0m
+[00:01:31.795,000] [0m<inf> homework: [CONTROL] processed seq=365 response=40 ms[0m
+[00:01:32.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:32.045,000] [1;33m<wrn> homework: [DEADLINE] seq=366 response=40 ms deadline=10 ms misses=367[0m
+[00:01:32.045,000] [0m<inf> homework: [CONTROL] processed seq=366 response=40 ms[0m
+[00:01:32.295,000] [0m<inf> homework: [CONTROL] processed seq=367 response=40 ms[0m
+[00:01:32.545,000] [0m<inf> homework: [CONTROL] processed seq=368 response=40 ms[0m
+[00:01:32.795,000] [0m<inf> homework: [CONTROL] processed seq=369 response=40 ms[0m
+[00:01:33.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:33.045,000] [1;33m<wrn> homework: [DEADLINE] seq=370 response=40 ms deadline=10 ms misses=371[0m
+[00:01:33.045,000] [0m<inf> homework: [CONTROL] processed seq=370 response=40 ms[0m
+[00:01:33.295,000] [0m<inf> homework: [CONTROL] processed seq=371 response=40 ms[0m
+[00:01:33.545,000] [0m<inf> homework: [CONTROL] processed seq=372 response=40 ms[0m
+[00:01:33.795,000] [0m<inf> homework: [CONTROL] processed seq=373 response=40 ms[0m
+[00:01:34.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:34.045,000] [1;33m<wrn> homework: [DEADLINE] seq=374 response=40 ms deadline=10 ms misses=375[0m
+[00:01:34.045,000] [0m<inf> homework: [CONTROL] processed seq=374 response=40 ms[0m
+[00:01:34.295,000] [0m<inf> homework: [CONTROL] processed seq=375 response=40 ms[0m
+[00:01:34.545,000] [0m<inf> homework: [CONTROL] processed seq=376 response=40 ms[0m
+[00:01:34.795,000] [0m<inf> homework: [CONTROL] processed seq=377 response=40 ms[0m
+[00:01:35.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:35.045,000] [1;33m<wrn> homework: [DEADLINE] seq=378 response=40 ms deadline=10 ms misses=379[0m
+[00:01:35.045,000] [0m<inf> homework: [CONTROL] processed seq=378 response=40 ms[0m
+[00:01:35.295,000] [0m<inf> homework: [CONTROL] processed seq=379 response=40 ms[0m
+[00:01:35.545,000] [0m<inf> homework: [CONTROL] processed seq=380 response=40 ms[0m
+[00:01:35.795,000] [0m<inf> homework: [CONTROL] processed seq=381 response=40 ms[0m
+[00:01:36.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:36.045,000] [1;33m<wrn> homework: [DEADLINE] seq=382 response=40 ms deadline=10 ms misses=383[0m
+[00:01:36.045,000] [0m<inf> homework: [CONTROL] processed seq=382 response=40 ms[0m
+[00:01:36.295,000] [0m<inf> homework: [CONTROL] processed seq=383 response=40 ms[0m
+[00:01:36.545,000] [0m<inf> homework: [CONTROL] processed seq=384 response=40 ms[0m
+[00:01:36.795,000] [0m<inf> homework: [CONTROL] processed seq=385 response=40 ms[0m
+[00:01:37.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:37.045,000] [1;33m<wrn> homework: [DEADLINE] seq=386 response=40 ms deadline=10 ms misses=387[0m
+[00:01:37.045,000] [0m<inf> homework: [CONTROL] processed seq=386 response=40 ms[0m
+[00:01:37.295,000] [0m<inf> homework: [CONTROL] processed seq=387 response=40 ms[0m
+[00:01:37.545,000] [0m<inf> homework: [CONTROL] processed seq=388 response=40 ms[0m
+[00:01:37.795,000] [0m<inf> homework: [CONTROL] processed seq=389 response=40 ms[0m
+[00:01:38.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:38.045,000] [1;33m<wrn> homework: [DEADLINE] seq=390 response=40 ms deadline=10 ms misses=391[0m
+[00:01:38.045,000] [0m<inf> homework: [CONTROL] processed seq=390 response=40 ms[0m
+[00:01:38.295,000] [0m<inf> homework: [CONTROL] processed seq=391 response=40 ms[0m
+[00:01:38.545,000] [0m<inf> homework: [CONTROL] processed seq=392 response=40 ms[0m
+[00:01:38.795,000] [0m<inf> homework: [CONTROL] processed seq=393 response=40 ms[0m
+[00:01:39.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:39.045,000] [1;33m<wrn> homework: [DEADLINE] seq=394 response=40 ms deadline=10 ms misses=395[0m
+[00:01:39.045,000] [0m<inf> homework: [CONTROL] processed seq=394 response=40 ms[0m
+[00:01:39.295,000] [0m<inf> homework: [CONTROL] processed seq=395 response=40 ms[0m
+[00:01:39.545,000] [0m<inf> homework: [CONTROL] processed seq=396 response=40 ms[0m
+[00:01:39.795,000] [0m<inf> homework: [CONTROL] processed seq=397 response=40 ms[0m
+[00:01:40.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:40.045,000] [1;33m<wrn> homework: [DEADLINE] seq=398 response=40 ms deadline=10 ms misses=399[0m
+[00:01:40.045,000] [0m<inf> homework: [CONTROL] processed seq=398 response=40 ms[0m
+[00:01:40.295,000] [0m<inf> homework: [CONTROL] processed seq=399 response=40 ms[0m
+[00:01:40.545,000] [0m<inf> homework: [CONTROL] processed seq=400 response=40 ms[0m
+[00:01:40.795,000] [0m<inf> homework: [CONTROL] processed seq=401 response=40 ms[0m
+[00:01:41.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:41.045,000] [1;33m<wrn> homework: [DEADLINE] seq=402 response=40 ms deadline=10 ms misses=403[0m
+[00:01:41.045,000] [0m<inf> homework: [CONTROL] processed seq=402 response=40 ms[0m
+[00:01:41.295,000] [0m<inf> homework: [CONTROL] processed seq=403 response=40 ms[0m
+[00:01:41.545,000] [0m<inf> homework: [CONTROL] processed seq=404 response=40 ms[0m
+[00:01:41.795,000] [0m<inf> homework: [CONTROL] processed seq=405 response=40 ms[0m
+[00:01:42.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:42.045,000] [1;33m<wrn> homework: [DEADLINE] seq=406 response=40 ms deadline=10 ms misses=407[0m
+[00:01:42.045,000] [0m<inf> homework: [CONTROL] processed seq=406 response=40 ms[0m
+[00:01:42.295,000] [0m<inf> homework: [CONTROL] processed seq=407 response=40 ms[0m
+[00:01:42.545,000] [0m<inf> homework: [CONTROL] processed seq=408 response=40 ms[0m
+[00:01:42.795,000] [0m<inf> homework: [CONTROL] processed seq=409 response=40 ms[0m
+[00:01:43.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:43.045,000] [1;33m<wrn> homework: [DEADLINE] seq=410 response=40 ms deadline=10 ms misses=411[0m
+[00:01:43.045,000] [0m<inf> homework: [CONTROL] processed seq=410 response=40 ms[0m
+[00:01:43.295,000] [0m<inf> homework: [CONTROL] processed seq=411 response=40 ms[0m
+[00:01:43.545,000] [0m<inf> homework: [CONTROL] processed seq=412 response=40 ms[0m
+[00:01:43.795,000] [0m<inf> homework: [CONTROL] processed seq=413 response=40 ms[0m
+[00:01:44.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:44.045,000] [1;33m<wrn> homework: [DEADLINE] seq=414 response=40 ms deadline=10 ms misses=415[0m
+[00:01:44.045,000] [0m<inf> homework: [CONTROL] processed seq=414 response=40 ms[0m
+[00:01:44.295,000] [0m<inf> homework: [CONTROL] processed seq=415 response=40 ms[0m
+[00:01:44.545,000] [0m<inf> homework: [CONTROL] processed seq=416 response=40 ms[0m
+[00:01:44.795,000] [0m<inf> homework: [CONTROL] processed seq=417 response=40 ms[0m
+[00:01:45.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:45.045,000] [1;33m<wrn> homework: [DEADLINE] seq=418 response=40 ms deadline=10 ms misses=419[0m
+[00:01:45.045,000] [0m<inf> homework: [CONTROL] processed seq=418 response=40 ms[0m
+[00:01:45.295,000] [0m<inf> homework: [CONTROL] processed seq=419 response=40 ms[0m
+[00:01:45.545,000] [0m<inf> homework: [CONTROL] processed seq=420 response=40 ms[0m
+[00:01:45.795,000] [0m<inf> homework: [CONTROL] processed seq=421 response=40 ms[0m
+[00:01:46.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:46.045,000] [1;33m<wrn> homework: [DEADLINE] seq=422 response=40 ms deadline=10 ms misses=423[0m
+[00:01:46.045,000] [0m<inf> homework: [CONTROL] processed seq=422 response=40 ms[0m
+[00:01:46.295,000] [0m<inf> homework: [CONTROL] processed seq=423 response=40 ms[0m
+[00:01:46.545,000] [0m<inf> homework: [CONTROL] processed seq=424 response=40 ms[0m
+[00:01:46.795,000] [0m<inf> homework: [CONTROL] processed seq=425 response=40 ms[0m
+[00:01:47.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:47.045,000] [1;33m<wrn> homework: [DEADLINE] seq=426 response=40 ms deadline=10 ms misses=427[0m
+[00:01:47.045,000] [0m<inf> homework: [CONTROL] processed seq=426 response=40 ms[0m
+[00:01:47.295,000] [0m<inf> homework: [CONTROL] processed seq=427 response=40 ms[0m
+[00:01:47.545,000] [0m<inf> homework: [CONTROL] processed seq=428 response=40 ms[0m
+[00:01:47.795,000] [0m<inf> homework: [CONTROL] processed seq=429 response=40 ms[0m
+[00:01:48.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:48.045,000] [1;33m<wrn> homework: [DEADLINE] seq=430 response=40 ms deadline=10 ms misses=431[0m
+[00:01:48.045,000] [0m<inf> homework: [CONTROL] processed seq=430 response=40 ms[0m
+[00:01:48.295,000] [0m<inf> homework: [CONTROL] processed seq=431 response=40 ms[0m
+[00:01:48.545,000] [0m<inf> homework: [CONTROL] processed seq=432 response=40 ms[0m
+[00:01:48.795,000] [0m<inf> homework: [CONTROL] processed seq=433 response=40 ms[0m
+[00:01:49.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:49.045,000] [1;33m<wrn> homework: [DEADLINE] seq=434 response=40 ms deadline=10 ms misses=435[0m
+[00:01:49.045,000] [0m<inf> homework: [CONTROL] processed seq=434 response=40 ms[0m
+[00:01:49.295,000] [0m<inf> homework: [CONTROL] processed seq=435 response=40 ms[0m
+[00:01:49.545,000] [0m<inf> homework: [CONTROL] processed seq=436 response=40 ms[0m
+[00:01:49.795,000] [0m<inf> homework: [CONTROL] processed seq=437 response=40 ms[0m
+[00:01:50.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:50.045,000] [1;33m<wrn> homework: [DEADLINE] seq=438 response=40 ms deadline=10 ms misses=439[0m
+[00:01:50.045,000] [0m<inf> homework: [CONTROL] processed seq=438 response=40 ms[0m
+[00:01:50.295,000] [0m<inf> homework: [CONTROL] processed seq=439 response=40 ms[0m
+[00:01:50.545,000] [0m<inf> homework: [CONTROL] processed seq=440 response=40 ms[0m
+[00:01:50.795,000] [0m<inf> homework: [CONTROL] processed seq=441 response=40 ms[0m
+[00:01:51.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:51.045,000] [1;33m<wrn> homework: [DEADLINE] seq=442 response=40 ms deadline=10 ms misses=443[0m
+[00:01:51.045,000] [0m<inf> homework: [CONTROL] processed seq=442 response=40 ms[0m
+[00:01:51.295,000] [0m<inf> homework: [CONTROL] processed seq=443 response=40 ms[0m
+[00:01:51.545,000] [0m<inf> homework: [CONTROL] processed seq=444 response=40 ms[0m
+[00:01:51.795,000] [0m<inf> homework: [CONTROL] processed seq=445 response=40 ms[0m
+[00:01:52.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:52.045,000] [1;33m<wrn> homework: [DEADLINE] seq=446 response=40 ms deadline=10 ms misses=447[0m
+[00:01:52.045,000] [0m<inf> homework: [CONTROL] processed seq=446 response=40 ms[0m
+[00:01:52.295,000] [0m<inf> homework: [CONTROL] processed seq=447 response=40 ms[0m
+[00:01:52.545,000] [0m<inf> homework: [CONTROL] processed seq=448 response=40 ms[0m
+[00:01:52.795,000] [0m<inf> homework: [CONTROL] processed seq=449 response=40 ms[0m
+[00:01:53.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:53.045,000] [1;33m<wrn> homework: [DEADLINE] seq=450 response=40 ms deadline=10 ms misses=451[0m
+[00:01:53.045,000] [0m<inf> homework: [CONTROL] processed seq=450 response=40 ms[0m
+[00:01:53.295,000] [0m<inf> homework: [CONTROL] processed seq=451 response=40 ms[0m
+[00:01:53.545,000] [0m<inf> homework: [CONTROL] processed seq=452 response=40 ms[0m
+[00:01:53.795,000] [0m<inf> homework: [CONTROL] processed seq=453 response=40 ms[0m
+[00:01:54.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:54.045,000] [1;33m<wrn> homework: [DEADLINE] seq=454 response=40 ms deadline=10 ms misses=455[0m
+[00:01:54.045,000] [0m<inf> homework: [CONTROL] processed seq=454 response=40 ms[0m
+[00:01:54.295,000] [0m<inf> homework: [CONTROL] processed seq=455 response=40 ms[0m
+[00:01:54.545,000] [0m<inf> homework: [CONTROL] processed seq=456 response=40 ms[0m
+[00:01:54.795,000] [0m<inf> homework: [CONTROL] processed seq=457 response=40 ms[0m
+[00:01:55.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:55.045,000] [1;33m<wrn> homework: [DEADLINE] seq=458 response=40 ms deadline=10 ms misses=459[0m
+[00:01:55.045,000] [0m<inf> homework: [CONTROL] processed seq=458 response=40 ms[0m
+[00:01:55.295,000] [0m<inf> homework: [CONTROL] processed seq=459 response=40 ms[0m
+[00:01:55.545,000] [0m<inf> homework: [CONTROL] processed seq=460 response=40 ms[0m
+[00:01:55.795,000] [0m<inf> homework: [CONTROL] processed seq=461 response=40 ms[0m
+[00:01:56.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:56.045,000] [1;33m<wrn> homework: [DEADLINE] seq=462 response=40 ms deadline=10 ms misses=463[0m
+[00:01:56.045,000] [0m<inf> homework: [CONTROL] processed seq=462 response=40 ms[0m
+[00:01:56.295,000] [0m<inf> homework: [CONTROL] processed seq=463 response=40 ms[0m
+[00:01:56.545,000] [0m<inf> homework: [CONTROL] processed seq=464 response=40 ms[0m
+[00:01:56.795,000] [0m<inf> homework: [CONTROL] processed seq=465 response=40 ms[0m
+[00:01:57.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:57.045,000] [1;33m<wrn> homework: [DEADLINE] seq=466 response=40 ms deadline=10 ms misses=467[0m
+[00:01:57.045,000] [0m<inf> homework: [CONTROL] processed seq=466 response=40 ms[0m
+[00:01:57.295,000] [0m<inf> homework: [CONTROL] processed seq=467 response=40 ms[0m
+[00:01:57.545,000] [0m<inf> homework: [CONTROL] processed seq=468 response=40 ms[0m
+[00:01:57.795,000] [0m<inf> homework: [CONTROL] processed seq=469 response=40 ms[0m
+[00:01:58.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:58.045,000] [1;33m<wrn> homework: [DEADLINE] seq=470 response=40 ms deadline=10 ms misses=471[0m
+[00:01:58.045,000] [0m<inf> homework: [CONTROL] processed seq=470 response=40 ms[0m
+[00:01:58.295,000] [0m<inf> homework: [CONTROL] processed seq=471 response=40 ms[0m
+[00:01:58.545,000] [0m<inf> homework: [CONTROL] processed seq=472 response=40 ms[0m
+[00:01:58.795,000] [0m<inf> homework: [CONTROL] processed seq=473 response=40 ms[0m
+[00:01:59.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:01:59.045,000] [1;33m<wrn> homework: [DEADLINE] seq=474 response=40 ms deadline=10 ms misses=475[0m
+[00:01:59.045,000] [0m<inf> homework: [CONTROL] processed seq=474 response=40 ms[0m
+[00:01:59.295,000] [0m<inf> homework: [CONTROL] processed seq=475 response=40 ms[0m
+[00:01:59.545,000] [0m<inf> homework: [CONTROL] processed seq=476 response=40 ms[0m
+[00:01:59.795,000] [0m<inf> homework: [CONTROL] processed seq=477 response=40 ms[0m
+[00:02:00.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:00.045,000] [1;33m<wrn> homework: [DEADLINE] seq=478 response=40 ms deadline=10 ms misses=479[0m
+[00:02:00.045,000] [0m<inf> homework: [CONTROL] processed seq=478 response=40 ms[0m
+[00:02:00.295,000] [0m<inf> homework: [CONTROL] processed seq=479 response=40 ms[0m
+[00:02:00.545,000] [0m<inf> homework: [CONTROL] processed seq=480 response=40 ms[0m
+[00:02:00.795,000] [0m<inf> homework: [CONTROL] processed seq=481 response=40 ms[0m
+[00:02:01.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:01.045,000] [1;33m<wrn> homework: [DEADLINE] seq=482 response=40 ms deadline=10 ms misses=483[0m
+[00:02:01.045,000] [0m<inf> homework: [CONTROL] processed seq=482 response=40 ms[0m
+[00:02:01.295,000] [0m<inf> homework: [CONTROL] processed seq=483 response=40 ms[0m
+[00:02:01.545,000] [0m<inf> homework: [CONTROL] processed seq=484 response=40 ms[0m
+[00:02:01.795,000] [0m<inf> homework: [CONTROL] processed seq=485 response=40 ms[0m
+[00:02:02.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:02.045,000] [1;33m<wrn> homework: [DEADLINE] seq=486 response=40 ms deadline=10 ms misses=487[0m
+[00:02:02.045,000] [0m<inf> homework: [CONTROL] processed seq=486 response=40 ms[0m
+[00:02:02.295,000] [0m<inf> homework: [CONTROL] processed seq=487 response=40 ms[0m
+[00:02:02.545,000] [0m<inf> homework: [CONTROL] processed seq=488 response=40 ms[0m
+[00:02:02.795,000] [0m<inf> homework: [CONTROL] processed seq=489 response=40 ms[0m
+[00:02:03.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:03.045,000] [1;33m<wrn> homework: [DEADLINE] seq=490 response=40 ms deadline=10 ms misses=491[0m
+[00:02:03.045,000] [0m<inf> homework: [CONTROL] processed seq=490 response=40 ms[0m
+[00:02:03.295,000] [0m<inf> homework: [CONTROL] processed seq=491 response=40 ms[0m
+[00:02:03.545,000] [0m<inf> homework: [CONTROL] processed seq=492 response=40 ms[0m
+[00:02:03.795,000] [0m<inf> homework: [CONTROL] processed seq=493 response=40 ms[0m
+[00:02:04.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:04.045,000] [1;33m<wrn> homework: [DEADLINE] seq=494 response=40 ms deadline=10 ms misses=495[0m
+[00:02:04.045,000] [0m<inf> homework: [CONTROL] processed seq=494 response=40 ms[0m
+[00:02:04.295,000] [0m<inf> homework: [CONTROL] processed seq=495 response=40 ms[0m
+[00:02:04.545,000] [0m<inf> homework: [CONTROL] processed seq=496 response=40 ms[0m
+[00:02:04.795,000] [0m<inf> homework: [CONTROL] processed seq=497 response=40 ms[0m
+[00:02:05.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:05.045,000] [1;33m<wrn> homework: [DEADLINE] seq=498 response=40 ms deadline=10 ms misses=499[0m
+[00:02:05.045,000] [0m<inf> homework: [CONTROL] processed seq=498 response=40 ms[0m
+[00:02:05.295,000] [0m<inf> homework: [CONTROL] processed seq=499 response=40 ms[0m
+[00:02:05.545,000] [0m<inf> homework: [CONTROL] processed seq=500 response=40 ms[0m
+[00:02:05.795,000] [0m<inf> homework: [CONTROL] processed seq=501 response=40 ms[0m
+[00:02:06.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:06.045,000] [1;33m<wrn> homework: [DEADLINE] seq=502 response=40 ms deadline=10 ms misses=503[0m
+[00:02:06.045,000] [0m<inf> homework: [CONTROL] processed seq=502 response=40 ms[0m
+[00:02:06.295,000] [0m<inf> homework: [CONTROL] processed seq=503 response=40 ms[0m
+[00:02:06.545,000] [0m<inf> homework: [CONTROL] processed seq=504 response=40 ms[0m
+[00:02:06.795,000] [0m<inf> homework: [CONTROL] processed seq=505 response=40 ms[0m
+[00:02:07.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:07.045,000] [1;33m<wrn> homework: [DEADLINE] seq=506 response=40 ms deadline=10 ms misses=507[0m
+[00:02:07.045,000] [0m<inf> homework: [CONTROL] processed seq=506 response=40 ms[0m
+[00:02:07.295,000] [0m<inf> homework: [CONTROL] processed seq=507 response=40 ms[0m
+[00:02:07.545,000] [0m<inf> homework: [CONTROL] processed seq=508 response=40 ms[0m
+[00:02:07.795,000] [0m<inf> homework: [CONTROL] processed seq=509 response=40 ms[0m
+[00:02:08.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:08.045,000] [1;33m<wrn> homework: [DEADLINE] seq=510 response=40 ms deadline=10 ms misses=511[0m
+[00:02:08.045,000] [0m<inf> homework: [CONTROL] processed seq=510 response=40 ms[0m
+[00:02:08.295,000] [0m<inf> homework: [CONTROL] processed seq=511 response=40 ms[0m
+[00:02:08.545,000] [0m<inf> homework: [CONTROL] processed seq=512 response=40 ms[0m
+[00:02:08.795,000] [0m<inf> homework: [CONTROL] processed seq=513 response=40 ms[0m
+[00:02:09.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:09.045,000] [1;33m<wrn> homework: [DEADLINE] seq=514 response=40 ms deadline=10 ms misses=515[0m
+[00:02:09.045,000] [0m<inf> homework: [CONTROL] processed seq=514 response=40 ms[0m
+[00:02:09.295,000] [0m<inf> homework: [CONTROL] processed seq=515 response=40 ms[0m
+[00:02:09.545,000] [0m<inf> homework: [CONTROL] processed seq=516 response=40 ms[0m
+[00:02:09.795,000] [0m<inf> homework: [CONTROL] processed seq=517 response=40 ms[0m
+[00:02:10.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:10.045,000] [1;33m<wrn> homework: [DEADLINE] seq=518 response=40 ms deadline=10 ms misses=519[0m
+[00:02:10.045,000] [0m<inf> homework: [CONTROL] processed seq=518 response=40 ms[0m
+[00:02:10.295,000] [0m<inf> homework: [CONTROL] processed seq=519 response=40 ms[0m
+[00:02:10.545,000] [0m<inf> homework: [CONTROL] processed seq=520 response=40 ms[0m
+[00:02:10.795,000] [0m<inf> homework: [CONTROL] processed seq=521 response=40 ms[0m
+[00:02:11.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:11.045,000] [1;33m<wrn> homework: [DEADLINE] seq=522 response=40 ms deadline=10 ms misses=523[0m
+[00:02:11.045,000] [0m<inf> homework: [CONTROL] processed seq=522 response=40 ms[0m
+[00:02:11.295,000] [0m<inf> homework: [CONTROL] processed seq=523 response=40 ms[0m
+[00:02:11.545,000] [0m<inf> homework: [CONTROL] processed seq=524 response=40 ms[0m
+[00:02:11.795,000] [0m<inf> homework: [CONTROL] processed seq=525 response=40 ms[0m
+[00:02:12.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:12.045,000] [1;33m<wrn> homework: [DEADLINE] seq=526 response=40 ms deadline=10 ms misses=527[0m
+[00:02:12.045,000] [0m<inf> homework: [CONTROL] processed seq=526 response=40 ms[0m
+[00:02:12.295,000] [0m<inf> homework: [CONTROL] processed seq=527 response=40 ms[0m
+[00:02:12.545,000] [0m<inf> homework: [CONTROL] processed seq=528 response=40 ms[0m
+[00:02:12.795,000] [0m<inf> homework: [CONTROL] processed seq=529 response=40 ms[0m
+[00:02:13.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:13.045,000] [1;33m<wrn> homework: [DEADLINE] seq=530 response=40 ms deadline=10 ms misses=531[0m
+[00:02:13.045,000] [0m<inf> homework: [CONTROL] processed seq=530 response=40 ms[0m
+[00:02:13.295,000] [0m<inf> homework: [CONTROL] processed seq=531 response=40 ms[0m
+[00:02:13.545,000] [0m<inf> homework: [CONTROL] processed seq=532 response=40 ms[0m
+[00:02:13.795,000] [0m<inf> homework: [CONTROL] processed seq=533 response=40 ms[0m
+[00:02:14.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:14.045,000] [1;33m<wrn> homework: [DEADLINE] seq=534 response=40 ms deadline=10 ms misses=535[0m
+[00:02:14.045,000] [0m<inf> homework: [CONTROL] processed seq=534 response=40 ms[0m
+[00:02:14.295,000] [0m<inf> homework: [CONTROL] processed seq=535 response=40 ms[0m
+[00:02:14.545,000] [0m<inf> homework: [CONTROL] processed seq=536 response=40 ms[0m
+[00:02:14.795,000] [0m<inf> homework: [CONTROL] processed seq=537 response=40 ms[0m
+[00:02:15.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:15.045,000] [1;33m<wrn> homework: [DEADLINE] seq=538 response=40 ms deadline=10 ms misses=539[0m
+[00:02:15.045,000] [0m<inf> homework: [CONTROL] processed seq=538 response=40 ms[0m
+[00:02:15.295,000] [0m<inf> homework: [CONTROL] processed seq=539 response=40 ms[0m
+[00:02:15.545,000] [0m<inf> homework: [CONTROL] processed seq=540 response=40 ms[0m
+[00:02:15.795,000] [0m<inf> homework: [CONTROL] processed seq=541 response=40 ms[0m
+[00:02:16.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:16.045,000] [1;33m<wrn> homework: [DEADLINE] seq=542 response=40 ms deadline=10 ms misses=543[0m
+[00:02:16.045,000] [0m<inf> homework: [CONTROL] processed seq=542 response=40 ms[0m
+[00:02:16.295,000] [0m<inf> homework: [CONTROL] processed seq=543 response=40 ms[0m
+[00:02:16.545,000] [0m<inf> homework: [CONTROL] processed seq=544 response=40 ms[0m
+[00:02:16.795,000] [0m<inf> homework: [CONTROL] processed seq=545 response=40 ms[0m
+[00:02:17.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:17.045,000] [1;33m<wrn> homework: [DEADLINE] seq=546 response=40 ms deadline=10 ms misses=547[0m
+[00:02:17.045,000] [0m<inf> homework: [CONTROL] processed seq=546 response=40 ms[0m
+[00:02:17.295,000] [0m<inf> homework: [CONTROL] processed seq=547 response=40 ms[0m
+[00:02:17.545,000] [0m<inf> homework: [CONTROL] processed seq=548 response=40 ms[0m
+[00:02:17.795,000] [0m<inf> homework: [CONTROL] processed seq=549 response=40 ms[0m
+[00:02:18.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:18.045,000] [1;33m<wrn> homework: [DEADLINE] seq=550 response=40 ms deadline=10 ms misses=551[0m
+[00:02:18.045,000] [0m<inf> homework: [CONTROL] processed seq=550 response=40 ms[0m
+[00:02:18.295,000] [0m<inf> homework: [CONTROL] processed seq=551 response=40 ms[0m
+[00:02:18.545,000] [0m<inf> homework: [CONTROL] processed seq=552 response=40 ms[0m
+[00:02:18.795,000] [0m<inf> homework: [CONTROL] processed seq=553 response=40 ms[0m
+[00:02:19.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:19.045,000] [1;33m<wrn> homework: [DEADLINE] seq=554 response=40 ms deadline=10 ms misses=555[0m
+[00:02:19.045,000] [0m<inf> homework: [CONTROL] processed seq=554 response=40 ms[0m
+[00:02:19.295,000] [0m<inf> homework: [CONTROL] processed seq=555 response=40 ms[0m
+[00:02:19.545,000] [0m<inf> homework: [CONTROL] processed seq=556 response=40 ms[0m
+[00:02:19.795,000] [0m<inf> homework: [CONTROL] processed seq=557 response=40 ms[0m
+[00:02:20.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:20.045,000] [1;33m<wrn> homework: [DEADLINE] seq=558 response=40 ms deadline=10 ms misses=559[0m
+[00:02:20.045,000] [0m<inf> homework: [CONTROL] processed seq=558 response=40 ms[0m
+[00:02:20.295,000] [0m<inf> homework: [CONTROL] processed seq=559 response=40 ms[0m
+[00:02:20.545,000] [0m<inf> homework: [CONTROL] processed seq=560 response=40 ms[0m
+[00:02:20.795,000] [0m<inf> homework: [CONTROL] processed seq=561 response=40 ms[0m
+[00:02:21.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:21.045,000] [1;33m<wrn> homework: [DEADLINE] seq=562 response=40 ms deadline=10 ms misses=563[0m
+[00:02:21.045,000] [0m<inf> homework: [CONTROL] processed seq=562 response=40 ms[0m
+[00:02:21.295,000] [0m<inf> homework: [CONTROL] processed seq=563 response=40 ms[0m
+[00:02:21.545,000] [0m<inf> homework: [CONTROL] processed seq=564 response=40 ms[0m
+[00:02:21.795,000] [0m<inf> homework: [CONTROL] processed seq=565 response=40 ms[0m
+[00:02:22.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:22.045,000] [1;33m<wrn> homework: [DEADLINE] seq=566 response=40 ms deadline=10 ms misses=567[0m
+[00:02:22.045,000] [0m<inf> homework: [CONTROL] processed seq=566 response=40 ms[0m
+[00:02:22.295,000] [0m<inf> homework: [CONTROL] processed seq=567 response=40 ms[0m
+[00:02:22.545,000] [0m<inf> homework: [CONTROL] processed seq=568 response=40 ms[0m
+[00:02:22.795,000] [0m<inf> homework: [CONTROL] processed seq=569 response=40 ms[0m
+[00:02:23.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:23.045,000] [1;33m<wrn> homework: [DEADLINE] seq=570 response=40 ms deadline=10 ms misses=571[0m
+[00:02:23.045,000] [0m<inf> homework: [CONTROL] processed seq=570 response=40 ms[0m
+[00:02:23.295,000] [0m<inf> homework: [CONTROL] processed seq=571 response=40 ms[0m
+[00:02:23.545,000] [0m<inf> homework: [CONTROL] processed seq=572 response=40 ms[0m
+[00:02:23.795,000] [0m<inf> homework: [CONTROL] processed seq=573 response=40 ms[0m
+[00:02:24.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:24.045,000] [1;33m<wrn> homework: [DEADLINE] seq=574 response=40 ms deadline=10 ms misses=575[0m
+[00:02:24.045,000] [0m<inf> homework: [CONTROL] processed seq=574 response=40 ms[0m
+[00:02:24.295,000] [0m<inf> homework: [CONTROL] processed seq=575 response=40 ms[0m
+[00:02:24.545,000] [0m<inf> homework: [CONTROL] processed seq=576 response=40 ms[0m
+[00:02:24.795,000] [0m<inf> homework: [CONTROL] processed seq=577 response=40 ms[0m
+[00:02:25.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:25.045,000] [1;33m<wrn> homework: [DEADLINE] seq=578 response=40 ms deadline=10 ms misses=579[0m
+[00:02:25.045,000] [0m<inf> homework: [CONTROL] processed seq=578 response=40 ms[0m
+[00:02:25.295,000] [0m<inf> homework: [CONTROL] processed seq=579 response=40 ms[0m
+[00:02:25.545,000] [0m<inf> homework: [CONTROL] processed seq=580 response=40 ms[0m
+[00:02:25.795,000] [0m<inf> homework: [CONTROL] processed seq=581 response=40 ms[0m
+[00:02:26.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:26.045,000] [1;33m<wrn> homework: [DEADLINE] seq=582 response=40 ms deadline=10 ms misses=583[0m
+[00:02:26.045,000] [0m<inf> homework: [CONTROL] processed seq=582 response=40 ms[0m
+[00:02:26.295,000] [0m<inf> homework: [CONTROL] processed seq=583 response=40 ms[0m
+[00:02:26.545,000] [0m<inf> homework: [CONTROL] processed seq=584 response=40 ms[0m
+[00:02:26.795,000] [0m<inf> homework: [CONTROL] processed seq=585 response=40 ms[0m
+[00:02:27.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:27.045,000] [1;33m<wrn> homework: [DEADLINE] seq=586 response=40 ms deadline=10 ms misses=587[0m
+[00:02:27.045,000] [0m<inf> homework: [CONTROL] processed seq=586 response=40 ms[0m
+[00:02:27.295,000] [0m<inf> homework: [CONTROL] processed seq=587 response=40 ms[0m
+[00:02:27.545,000] [0m<inf> homework: [CONTROL] processed seq=588 response=40 ms[0m
+[00:02:27.795,000] [0m<inf> homework: [CONTROL] processed seq=589 response=40 ms[0m
+[00:02:28.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:28.045,000] [1;33m<wrn> homework: [DEADLINE] seq=590 response=40 ms deadline=10 ms misses=591[0m
+[00:02:28.045,000] [0m<inf> homework: [CONTROL] processed seq=590 response=40 ms[0m
+[00:02:28.295,000] [0m<inf> homework: [CONTROL] processed seq=591 response=40 ms[0m
+[00:02:28.545,000] [0m<inf> homework: [CONTROL] processed seq=592 response=40 ms[0m
+[00:02:28.795,000] [0m<inf> homework: [CONTROL] processed seq=593 response=40 ms[0m
+[00:02:29.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:29.045,000] [1;33m<wrn> homework: [DEADLINE] seq=594 response=40 ms deadline=10 ms misses=595[0m
+[00:02:29.045,000] [0m<inf> homework: [CONTROL] processed seq=594 response=40 ms[0m
+[00:02:29.295,000] [0m<inf> homework: [CONTROL] processed seq=595 response=40 ms[0m
+[00:02:29.545,000] [0m<inf> homework: [CONTROL] processed seq=596 response=40 ms[0m
+[00:02:29.795,000] [0m<inf> homework: [CONTROL] processed seq=597 response=40 ms[0m
+[00:02:30.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:30.045,000] [1;33m<wrn> homework: [DEADLINE] seq=598 response=40 ms deadline=10 ms misses=599[0m
+[00:02:30.045,000] [0m<inf> homework: [CONTROL] processed seq=598 response=40 ms[0m
+[00:02:30.295,000] [0m<inf> homework: [CONTROL] processed seq=599 response=40 ms[0m
+[00:02:30.545,000] [0m<inf> homework: [CONTROL] processed seq=600 response=40 ms[0m
+[00:02:30.795,000] [0m<inf> homework: [CONTROL] processed seq=601 response=40 ms[0m
+[00:02:31.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:31.045,000] [1;33m<wrn> homework: [DEADLINE] seq=602 response=40 ms deadline=10 ms misses=603[0m
+[00:02:31.045,000] [0m<inf> homework: [CONTROL] processed seq=602 response=40 ms[0m
+[00:02:31.295,000] [0m<inf> homework: [CONTROL] processed seq=603 response=40 ms[0m
+[00:02:31.545,000] [0m<inf> homework: [CONTROL] processed seq=604 response=40 ms[0m
+[00:02:31.795,000] [0m<inf> homework: [CONTROL] processed seq=605 response=40 ms[0m
+[00:02:32.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:32.045,000] [1;33m<wrn> homework: [DEADLINE] seq=606 response=40 ms deadline=10 ms misses=607[0m
+[00:02:32.045,000] [0m<inf> homework: [CONTROL] processed seq=606 response=40 ms[0m
+[00:02:32.295,000] [0m<inf> homework: [CONTROL] processed seq=607 response=40 ms[0m
+[00:02:32.545,000] [0m<inf> homework: [CONTROL] processed seq=608 response=40 ms[0m
+[00:02:32.795,000] [0m<inf> homework: [CONTROL] processed seq=609 response=40 ms[0m
+[00:02:33.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:33.045,000] [1;33m<wrn> homework: [DEADLINE] seq=610 response=40 ms deadline=10 ms misses=611[0m
+[00:02:33.045,000] [0m<inf> homework: [CONTROL] processed seq=610 response=40 ms[0m
+[00:02:33.295,000] [0m<inf> homework: [CONTROL] processed seq=611 response=40 ms[0m
+[00:02:33.545,000] [0m<inf> homework: [CONTROL] processed seq=612 response=40 ms[0m
+[00:02:33.795,000] [0m<inf> homework: [CONTROL] processed seq=613 response=40 ms[0m
+[00:02:34.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:34.045,000] [1;33m<wrn> homework: [DEADLINE] seq=614 response=40 ms deadline=10 ms misses=615[0m
+[00:02:34.045,000] [0m<inf> homework: [CONTROL] processed seq=614 response=40 ms[0m
+[00:02:34.295,000] [0m<inf> homework: [CONTROL] processed seq=615 response=40 ms[0m
+[00:02:34.545,000] [0m<inf> homework: [CONTROL] processed seq=616 response=40 ms[0m
+[00:02:34.795,000] [0m<inf> homework: [CONTROL] processed seq=617 response=40 ms[0m
+[00:02:35.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:35.045,000] [1;33m<wrn> homework: [DEADLINE] seq=618 response=40 ms deadline=10 ms misses=619[0m
+[00:02:35.045,000] [0m<inf> homework: [CONTROL] processed seq=618 response=40 ms[0m
+[00:02:35.295,000] [0m<inf> homework: [CONTROL] processed seq=619 response=40 ms[0m
+[00:02:35.545,000] [0m<inf> homework: [CONTROL] processed seq=620 response=40 ms[0m
+[00:02:35.795,000] [0m<inf> homework: [CONTROL] processed seq=621 response=40 ms[0m
+[00:02:36.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:36.045,000] [1;33m<wrn> homework: [DEADLINE] seq=622 response=40 ms deadline=10 ms misses=623[0m
+[00:02:36.045,000] [0m<inf> homework: [CONTROL] processed seq=622 response=40 ms[0m
+[00:02:36.295,000] [0m<inf> homework: [CONTROL] processed seq=623 response=40 ms[0m
+[00:02:36.545,000] [0m<inf> homework: [CONTROL] processed seq=624 response=40 ms[0m
+[00:02:36.795,000] [0m<inf> homework: [CONTROL] processed seq=625 response=40 ms[0m
+[00:02:37.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:37.045,000] [1;33m<wrn> homework: [DEADLINE] seq=626 response=40 ms deadline=10 ms misses=627[0m
+[00:02:37.045,000] [0m<inf> homework: [CONTROL] processed seq=626 response=40 ms[0m
+[00:02:37.295,000] [0m<inf> homework: [CONTROL] processed seq=627 response=40 ms[0m
+[00:02:37.545,000] [0m<inf> homework: [CONTROL] processed seq=628 response=40 ms[0m
+[00:02:37.795,000] [0m<inf> homework: [CONTROL] processed seq=629 response=40 ms[0m
+[00:02:38.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:38.045,000] [1;33m<wrn> homework: [DEADLINE] seq=630 response=40 ms deadline=10 ms misses=631[0m
+[00:02:38.045,000] [0m<inf> homework: [CONTROL] processed seq=630 response=40 ms[0m
+[00:02:38.295,000] [0m<inf> homework: [CONTROL] processed seq=631 response=40 ms[0m
+[00:02:38.545,000] [0m<inf> homework: [CONTROL] processed seq=632 response=40 ms[0m
+[00:02:38.795,000] [0m<inf> homework: [CONTROL] processed seq=633 response=40 ms[0m
+[00:02:39.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:39.045,000] [1;33m<wrn> homework: [DEADLINE] seq=634 response=40 ms deadline=10 ms misses=635[0m
+[00:02:39.045,000] [0m<inf> homework: [CONTROL] processed seq=634 response=40 ms[0m
+[00:02:39.295,000] [0m<inf> homework: [CONTROL] processed seq=635 response=40 ms[0m
+[00:02:39.545,000] [0m<inf> homework: [CONTROL] processed seq=636 response=40 ms[0m
+[00:02:39.795,000] [0m<inf> homework: [CONTROL] processed seq=637 response=40 ms[0m
+[00:02:40.045,000] [1;33m<wrn> homework: Skipped 3 messages[0m
+[00:02:40.045,000] [1;33m<wrn> homework: [DEADLINE] seq=638 response=40 ms deadline=10 ms misses=639[0m
+[00:02:40.045,000] [0m<inf> homework: [CONTROL] processed seq=638 response=40 ms[0m
+[00:02:40.295,000] [0m<inf> homework: [CONTROL] processed seq=639 response=40 ms[0m
